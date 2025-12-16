@@ -1,0 +1,95 @@
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #0b0f4d; 
+    font-family: Arial, sans-serif;
+}
+
+
+.weather-card {
+    width: 600px; 
+    height: 350px; 
+    background-color: #3b3bff; 
+    color: white;
+    padding: 30px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 15px; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+
+.header {
+    
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+
+
+
+input{
+  
+    background: none;
+    outline: none;
+    font-size: 20px;
+    color: white;
+    border: none;
+    
+}
+
+input::placeholder {
+  color:black;
+}
+
+
+
+.content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-grow: 1; 
+    padding-bottom: 48px;
+}
+
+#location-name{
+    padding-top: 13px;
+    font-size: 30px;
+}
+
+
+.weather {
+    position: relative;
+    width: 150px; 
+    height: 150px; 
+    margin-left: 20px;
+}
+
+#wimg{
+    width: 100%;
+  height: auto
+}
+
+
+.temperature {
+    text-align: right;
+    margin-right: 20px;
+}
+
+.current-temp {
+    font-size: 5.5em; 
+    font-weight: 300;
+    line-height: 1;
+}
+
+.feels-like {
+    font-size: 1.5em;
+    opacity: 0.8;
+}
